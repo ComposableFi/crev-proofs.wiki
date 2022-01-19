@@ -12,7 +12,7 @@ Composable maintains the following policy for trusting external and internal par
 Contact us through the discussions page to be added to our set, with your crev-proofs repository linked. Please ensure the following when requesting this status:
 
 - Enable 2FA.
-- Always [sign](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits) commits in your own work.
+- Always [sign](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits) your own work.
 
 Do not apply with an account that you do not own, as we are trusting you as a person, not the company you work for.
 
